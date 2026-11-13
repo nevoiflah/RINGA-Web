@@ -14,7 +14,8 @@ const Brand = () => (
   </span>
 );
 
-function LangToggle() {
+// Hidden while the site is English-only; render it again to bring Hebrew back.
+export function LangToggle() {
   const { lang, setLang } = useLang();
   return (
     <div
@@ -116,8 +117,6 @@ export default function Nav() {
           <div className="hidden items-center gap-6 lg:flex">
             {links.map((l) => renderLink(l))}
           </div>
-
-          <LangToggle />
 
           {/* Mobile menu toggle */}
           <button

@@ -21,7 +21,11 @@ const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 const STORAGE_KEY = "ringa-lang";
 
+// English-only for now. Flip this to re-enable the Hebrew toggle.
+const ENGLISH_ONLY = true;
+
 function readInitialLang(): Lang {
+  if (ENGLISH_ONLY) return "en";
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved === "en" || saved === "he") return saved;
