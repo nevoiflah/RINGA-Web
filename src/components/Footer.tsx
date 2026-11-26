@@ -20,10 +20,6 @@ export default function Footer() {
               <span className="text-gradient text-2xl font-black tracking-wide">RINGA</span>
             </span>
             <p className="mt-3.5 text-[0.92rem] leading-relaxed text-muted">{t.cta.body}</p>
-            <span className="mt-4 inline-flex items-center gap-2 rounded-full bg-coral/15 px-3.5 py-1.5 text-[0.74rem] font-bold tracking-wide text-coral">
-              <span className="h-1.5 w-1.5 rounded-full bg-coral" style={{ animation: "blink 2s ease-in-out infinite" }} />
-              {t.badges.comingSoon}
-            </span>
           </div>
 
           {/* links */}

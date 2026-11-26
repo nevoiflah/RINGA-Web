@@ -54,15 +54,6 @@ export default function StoreBadges({ className = "" }: { className?: string }) 
   const { t } = useLang();
   return (
     <div className={`flex flex-col items-center gap-4 ${className}`}>
-      {/* coming-soon status pill */}
-      <span className="inline-flex items-center gap-2 rounded-full bg-coral/15 px-4 py-1.5 text-[0.78rem] font-bold tracking-wide text-coral">
-        <span
-          className="h-1.5 w-1.5 rounded-full bg-coral"
-          style={{ animation: "blink 2s ease-in-out infinite" }}
-        />
-        {t.badges.comingSoon}
-      </span>
-
       <div className="flex flex-wrap items-center justify-center gap-3.5">
         <Badge
           sub={t.badges.appStoreSub}
@@ -75,7 +66,8 @@ export default function StoreBadges({ className = "" }: { className?: string }) 
           sub={t.badges.playSub}
           name={t.badges.playName}
           icon={<GooglePlayIcon className="h-6 w-6" />}
-          label={`${t.badges.playName} - ${t.badges.comingSoon}`}
+          label={t.badges.playName}
+          href={STORE_LINKS.googlePlay}
         />
       </div>
     </div>
